@@ -1,10 +1,15 @@
 # Neevets Portfolio
 
-Personal portfolio built with React, TypeScript, Vite, and Tailwind CSS.
+![Node.js 24 LTS](https://img.shields.io/badge/Node.js-24%20LTS-339933?logo=nodedotjs&logoColor=white)
+![Language TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?logo=typescript&logoColor=white)
+![UI React](https://img.shields.io/badge/UI-React-087EA4?logo=react&logoColor=white)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+Personal portfolio built with React, TypeScript, Vite, and Tailwind CSS
 
 ## Requirements
 
-- Node.js 24.x
+- Node.js 24 LTS
 - npm
 
 ## Getting started
@@ -14,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-Vite serves the development site at `http://localhost:8080`.
+Vite serves the development site at `http://localhost:8080`
 
 ## Quality checks
 
@@ -49,4 +54,4 @@ npm run preview
 
 ## Deployment
 
-The project is configured for Vercel. The Vercel configuration includes an SPA fallback so client-side routes resolve through `index.html`.
+The project is configured for Vercel. The Vercel configuration includes an SPA fallback so client-side routes resolve through `index.html`
